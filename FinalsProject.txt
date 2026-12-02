@@ -1,0 +1,5 @@
+Personal Portfolio / Company Website
+
+- Plan the content of your website
+- Create HTML structure
+- Create the Folder "Project" in your drive
